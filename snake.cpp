@@ -1,15 +1,14 @@
 ﻿#include <iostream>
 #include "raylib.h"
 #include "snake.h"
-using namespace std;
 
-int cellSize = 30;
-int cellCount = 25;
+using namespace std;
 
 int main() {
 	
 	InitWindow(cellSize * cellCount, cellSize * cellCount, "snake game");
-
+	SetTargetFPS(60);
+	Food food;
 	while (WindowShouldClose() == false) {
 
 
@@ -22,7 +21,7 @@ int main() {
 
 		BeginDrawing();
 		ClearBackground(GetColor(0x75a743ff));
-		DrawRectangle(2 * cellSize, 3*cellSize,cellSize,cellSize, RED);
+		food.draw();
 		EndDrawing();
 	}
 	CloseWindow();
