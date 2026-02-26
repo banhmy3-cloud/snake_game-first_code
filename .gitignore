@@ -1,0 +1,10 @@
+.vs/
+out/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.user
+*.aps
+*.pch
